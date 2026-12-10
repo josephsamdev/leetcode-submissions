@@ -5,7 +5,7 @@ def findClosestNumber(self, nums: list[int]) -> int:
         for num in nums:
                 if abs(num) < abs(closest):
                         closest = num
-        if closest < 0 and abs(closest):
+        if closest < 0 and abs(closest) in nums:
                 return abs(closest)
         else:
                 return closest
